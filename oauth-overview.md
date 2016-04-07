@@ -1,9 +1,3 @@
----
-title: OAuth Overview 
-owner: API
----
-
-<strong><%= modified_date %></strong>
 
 ## <a id='overview'></a> What is Oauth?
 

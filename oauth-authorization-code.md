@@ -1,9 +1,3 @@
----
-title: OAuth Authorization Code 
-owner: API
----
-
-<strong><%= modified_date %></strong>
 
 ## <a id='overview'></a> OAuth Authorization Code
 

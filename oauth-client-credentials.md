@@ -1,9 +1,3 @@
----
-title: OAuth Client Credentials 
-owner: API
----
-
-<strong><%= modified_date %></strong>
 
 ## <a id='overview'></a> OAuth Client Credentials Tutorial
 

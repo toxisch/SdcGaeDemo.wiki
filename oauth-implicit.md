@@ -1,9 +1,3 @@
----
-title: OAuth Implicit 
-owner: API
----
-
-<strong><%= modified_date %></strong>
 
 ## <a id='overview'></a> OAuth Implicit Tutorial
 

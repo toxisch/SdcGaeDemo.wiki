@@ -1,9 +1,3 @@
----
-title: SmartMessaging API
-owner: API
----
-
-<strong><%= modified_date %></strong>
 
 ## <a id='overview'></a> Overview
 
